@@ -1,0 +1,3 @@
+D:/code/items/Ball_Brick/build/CMakeFiles/Breakout.dir
+D:/code/items/Ball_Brick/build/CMakeFiles/edit_cache.dir
+D:/code/items/Ball_Brick/build/CMakeFiles/rebuild_cache.dir

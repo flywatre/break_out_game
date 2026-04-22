@@ -1,0 +1,3 @@
+D:\softwares\QT\Tools\CMake_64\bin\cmake.exe -E rm -f CMakeFiles\Breakout.dir/objects.a
+C:\Users\70798\c++background\x86_64-15.1.0-release-win32-seh-ucrt-rt_v12-rev0\mingw64\bin\ar.exe qc CMakeFiles\Breakout.dir/objects.a @CMakeFiles\Breakout.dir\objects1.rsp
+C:\Users\70798\c++background\x86_64-15.1.0-release-win32-seh-ucrt-rt_v12-rev0\mingw64\bin\g++.exe -g -Wl,--whole-archive CMakeFiles\Breakout.dir/objects.a -Wl,--no-whole-archive -o Breakout.exe -Wl,--out-implib,libBreakout.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\Breakout.dir\linkLibs.rsp

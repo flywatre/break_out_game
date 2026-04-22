@@ -1,0 +1,76 @@
+{
+    "screenWidth": 800,
+    "screenHeight": 600,
+    "windowTitle": "Breakout - PowerUps & Particles",
+    "targetFPS": 60,
+    "maxParticles": 200,
+    "ball": {
+        "radius": 8.0,
+        "color": [255, 255, 255, 255],
+        "initialSpeedX": 200.0,
+        "initialSpeedY": -200.0,
+        "maxBounceAngle": 75.0,
+        "baseSpeed": 400.0,
+        "trailEnabled": true,
+        "trailLength": 12
+    },
+    "paddle": {
+        "width": 120.0,
+        "height": 15.0,
+        "color": [211, 211, 211, 255],
+        "speed": 500.0,
+        "yOffsetFromBottom": 40.0,
+        "ballStartYOffset": 100.0
+    },
+    "bricks": {
+        "rows": 5,
+        "cols": 8,
+        "width": 0,
+        "height": 20,
+        "spacing": 4,
+        "startY": 50,
+        "colors": [
+            [255, 0, 0, 255],
+            [255, 165, 0, 255],
+            [255, 255, 0, 255],
+            [0, 255, 0, 255],
+            [0, 0, 255, 255]
+        ]
+    },
+    "game": {
+        "scorePerNormalBrick": 10,
+        "scorePerHardBrick": 20,
+        "hardBrickHitPoints": 2,
+        "backgroundColor": [0, 0, 0, 255],
+        "scoreTextColor": [255, 255, 255, 255],
+        "winTextColor": [0, 255, 0, 255],
+        "loseTextColor": [255, 0, 0, 255],
+        "infoTextColor": [128, 128, 128, 255],
+        "initialLives": 3
+    },
+    "powerups": {
+        "size": 20.0,
+        "speed": 150.0,
+        "dropProbability": 0.3,
+        "types": [
+            {
+                "name": "length",
+                "color": [0, 255, 0, 255],
+                "duration": 10.0,
+                "effectValue": 60.0
+            },
+            {
+                "name": "multiball",
+                "color": [255, 255, 0, 255],
+                "duration": -1,
+                "effectValue": 0
+            },
+            {
+                "name": "slow",
+                "color": [0, 0, 255, 255],
+                "duration": 8.0,
+                "effectValue": 0.5
+            }
+        ]
+    }
+}
